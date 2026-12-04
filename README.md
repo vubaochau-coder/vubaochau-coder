@@ -1,11 +1,23 @@
-<h1 align="center">Xin chào, mình là Vũ Bảo Châu 👋</h1>
-<h3 align="center">Flutter Developer · Hồ Chí Minh City 🇻🇳</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=480&lines=Flutter+%26+Dart+Developer;Bloc+%2B+Clean+Code;Learning+Node.js+for+backend+%F0%9F%8C%B1" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vubaochau-coder/vubaochau-coder/main/assets/christmas/banner-dark.svg" />
+    <img src="https://raw.githubusercontent.com/vubaochau-coder/vubaochau-coder/main/assets/christmas/banner-light.svg" width="100%" alt="Xin chào, mình là Vũ Bảo Châu - Merry Christmas" />
+  </picture>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F87171&center=true&vCenter=true&width=480&lines=Flutter+%26+Dart+Developer;Bloc+%2B+Clean+Code;Learning+Node.js+for+backend+%F0%9F%8C%B1;Merry+Christmas+2026+%F0%9F%8C%84%E2%9C%A8" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=C41E3A&center=true&vCenter=true&width=480&lines=Flutter+%26+Dart+Developer;Bloc+%2B+Clean+Code;Learning+Node.js+for+backend+%F0%9F%8C%B1;Merry+Christmas+2026+%F0%9F%8C%84%E2%9C%A8" alt="Typing SVG" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vubaochau-coder/vubaochau-coder/main/assets/christmas/fairy-lights-dark.svg" />
+    <img src="https://raw.githubusercontent.com/vubaochau-coder/vubaochau-coder/main/assets/christmas/fairy-lights-light.svg" width="100%" alt="Christmas Fairy Lights" />
+  </picture>
+</p>
 
 ### 🧑‍💻 About Me
 
@@ -92,19 +104,19 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vubaochau-coder&show_icons=true&theme=tokyonight&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=vubaochau-coder&show_icons=true&theme=default&hide_border=false" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vubaochau-coder&show_icons=true&bg_color=141b1f&title_color=f87171&icon_color=facc15&text_color=e6edf3&border_color=2e4c3d" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=vubaochau-coder&show_icons=true&bg_color=fffafa&title_color=c41e3a&icon_color=1e7e34&text_color=1f2328&border_color=f3d1d1" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vubaochau-coder&layout=compact&theme=tokyonight&hide_border=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vubaochau-coder&layout=compact&theme=default&hide_border=false" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vubaochau-coder&layout=compact&bg_color=141b1f&title_color=f87171&text_color=e6edf3&border_color=2e4c3d" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vubaochau-coder&layout=compact&bg_color=fffafa&title_color=c41e3a&text_color=1f2328&border_color=f3d1d1" alt="Top languages" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vubaochau-coder&theme=tokyonight&hide_border=true" />
-    <img src="https://streak-stats.demolab.com?user=vubaochau-coder&theme=default&hide_border=false" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vubaochau-coder&background=141B1F&border=2E4C3D&stroke=2E4C3D&ring=F87171&fire=FACC15&currStreakNum=4ADE80&sideNums=4ADE80&currStreakLabel=F87171&sideLabels=E6EDF3&dates=8D96A0" />
+    <img src="https://streak-stats.demolab.com?user=vubaochau-coder&background=FFFAFA&border=F3D1D1&stroke=F3D1D1&ring=C41E3A&fire=E63946&currStreakNum=1E7E34&sideNums=1E7E34&currStreakLabel=C41E3A&sideLabels=1F2328&dates=656D76" alt="GitHub streak" />
   </picture>
 </p>
 
@@ -125,7 +137,7 @@
 </p>
 
 <p align="center">
-  <img src="https://hits.sh/github.com/vubaochau-coder.svg?style=flat-square&label=Profile%20Views&color=8a2be2" alt="Profile views" />
+  <img src="https://hits.sh/github.com/vubaochau-coder.svg?style=flat-square&label=Profile%20Views&color=c41e3a" alt="Profile views" />
 </p>
 
-<p align="center"><i>⭐ Thanks for visiting — have a great day! ⭐</i></p>
+<p align="center"><i>🎄 Thanks for visiting — Merry Christmas &amp; Happy Coding! ❄️</i></p>

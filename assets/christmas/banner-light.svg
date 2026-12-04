@@ -1,0 +1,286 @@
+<svg viewBox="0 0 800 185" width="800" height="185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Xin chào, mình là Vũ Bảo Châu - Merry Christmas">
+  <style><![CDATA[
+    @keyframes twinkle-a {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes twinkle-b {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes snow-fall-1 {
+      0% { transform: translate(0, -14px); opacity: 0; }
+      12% { opacity: 0.85; }
+      88% { opacity: 0.8; }
+      100% { transform: translate(20px, 195px); opacity: 0; }
+    }
+    @keyframes snow-fall-2 {
+      0% { transform: translate(0, -14px); opacity: 0; }
+      12% { opacity: 0.7; }
+      88% { opacity: 0.65; }
+      100% { transform: translate(-16px, 195px); opacity: 0; }
+    }
+    @keyframes snow-fall-3 {
+      0% { transform: translate(0, -14px); opacity: 0; }
+      18% { opacity: 0.6; }
+      82% { opacity: 0.55; }
+      100% { transform: translate(10px, 195px); opacity: 0; }
+    }
+    @keyframes sleigh-fly {
+      0%   { transform: translate(-190px, 34px) rotate(-3deg); opacity: 0; }
+      5%   { opacity: 1; }
+      30%  { transform: translate(160px, 18px) rotate(-1deg); }
+      60%  { transform: translate(490px, 27px) rotate(1.5deg); }
+      92%  { opacity: 1; }
+      100% { transform: translate(860px, 12px) rotate(-2deg); opacity: 0; }
+    }
+    @keyframes leg-gallop-a {
+      0%, 100% { transform: rotate(-22deg); }
+      50% { transform: rotate(20deg); }
+    }
+    @keyframes leg-gallop-b {
+      0%, 100% { transform: rotate(20deg); }
+      50% { transform: rotate(-22deg); }
+    }
+    .bulb-a { animation: twinkle-a 2.2s ease-in-out infinite; }
+    .bulb-b { animation: twinkle-b 2.2s ease-in-out infinite; }
+    .bulb-c { animation: twinkle-a 2.8s ease-in-out 0.6s infinite; }
+    .sf-1 { animation: snow-fall-1 6.8s linear infinite; }
+    .sf-2 { animation: snow-fall-2 8.5s linear infinite; }
+    .sf-3 { animation: snow-fall-3 10.8s linear infinite; }
+    .sleigh-anim { animation: sleigh-fly 14s linear infinite; }
+    .leg-a { animation: leg-gallop-a 0.45s ease-in-out infinite; }
+    .leg-b { animation: leg-gallop-b 0.45s ease-in-out infinite; }
+  ]]></style>
+
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe" />
+      <stop offset="55%" stop-color="#eff6ff" />
+      <stop offset="100%" stop-color="#fee2e2" />
+    </linearGradient>
+    <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.7" />
+      <stop offset="55%" stop-color="#fde047" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="star-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="800" height="185" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <rect x="0" y="0" width="800" height="185" rx="12" fill="url(#sky)" />
+
+    <!-- Winter Sun Glow -->
+    <g>
+      <circle cx="708" cy="38" r="34" fill="url(#sun-glow)" />
+      <circle cx="708" cy="38" r="13.5" fill="#fef08a" opacity="0.85" />
+    </g>
+
+    <!-- Santa Claus & Reindeer Sleigh -->
+    <g class="sleigh-anim">
+      <g transform="scale(0.92)">
+        <path d="M -38 22 Q -18 20 -4 23" fill="none" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="2 4" opacity="0.7" />
+        <circle cx="-14" cy="21" r="1.5" fill="#f59e0b" class="bulb-a" />
+        <circle cx="-26" cy="24" r="1.2" fill="#ef4444" class="bulb-b" />
+        <circle cx="-36" cy="19" r="1.0" fill="#f59e0b" class="bulb-c" />
+
+        <!-- Gift Sack -->
+        <ellipse cx="9" cy="14" rx="7.5" ry="6.5" transform="rotate(-12 9 14)" fill="#b45309" />
+        <rect x="11" y="7" width="5.5" height="5.5" rx="0.8" transform="rotate(12 13 9)" fill="#16a34a" />
+        <line x1="13.8" y1="7" x2="13.8" y2="12.5" stroke="#fef08a" stroke-width="1.1" transform="rotate(12 13 9)" />
+
+        <!-- Santa -->
+        <path d="M 15 20 Q 16 10 23 10 Q 29 10 30 20 Z" fill="#dc2626" />
+        <path d="M 16 14 Q 23 12.5 29 14" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+        <circle cx="23.5" cy="7.5" r="3.6" fill="#fed7aa" />
+        <path d="M 20.5 8.2 Q 21 13.5 25.5 12.5 Q 28.5 11.8 27.5 8.2 Z" fill="#ffffff" />
+        <path d="M 19.8 6.2 Q 21 0.5 27 5.5" fill="#dc2626" />
+        <path d="M 19.5 6.2 Q 23.5 4.8 27.5 6.2" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+        <circle cx="18.2" cy="4.2" r="1.8" fill="#ffffff" />
+        <circle cx="30" cy="14" r="1.8" fill="#166534" />
+
+        <!-- Sleigh -->
+        <path d="M -3 29 L 40 29 Q 48 29 50 22" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" />
+        <line x1="6" y1="24" x2="6" y2="29" stroke="#d97706" stroke-width="1.8" />
+        <line x1="31" y1="24" x2="31" y2="29" stroke="#d97706" stroke-width="1.8" />
+        <path d="M 0 14 Q -2 25 8 25 L 35 25 Q 43 25 45 16 Q 41 18 37 18 L 12 18 Q 6 18 4 13 Z" fill="#b91c1c" />
+        <path d="M 1 14 Q 6 19 13 19 L 37 19 Q 41 19 44.5 16.5" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round" />
+
+        <!-- Reins -->
+        <path d="M 30 14 Q 52 17 78 12 Q 98 15 120 11" fill="none" stroke="#d97706" stroke-width="1" opacity="0.85" />
+
+        <!-- Reindeer 1 -->
+        <g transform="translate(58, 3)">
+          <g transform="translate(5, 15)"><g class="leg-b"><path d="M 0 0 L -4 8 L -7 9" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(8, 15)"><g class="leg-a"><path d="M 0 0 L 3 8 L 1 10" fill="none" stroke="#92400e" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(19, 14)"><g class="leg-b"><path d="M 0 0 L 5 7 L 3 10" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(21, 14)"><g class="leg-a"><path d="M 0 0 L 7 5 L 6 8" fill="none" stroke="#92400e" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <path d="M 2 11 Q -2 8 0 6 Q 3 8 4 11 Z" fill="#fef3c7" />
+          <ellipse cx="13" cy="13" rx="10.5" ry="4.6" fill="#92400e" />
+          <ellipse cx="13" cy="14.5" rx="7.5" ry="2.2" fill="#b45309" opacity="0.65" />
+          <path d="M 19 12 L 24 4 L 29 5 L 23 14 Z" fill="#92400e" />
+          <ellipse cx="27.5" cy="5.5" rx="4.8" ry="2.8" transform="rotate(8 27.5 5.5)" fill="#92400e" />
+          <ellipse cx="23.5" cy="3.5" rx="2.2" ry="1.1" transform="rotate(-30 23.5 3.5)" fill="#78350f" />
+          <circle cx="28.2" cy="4.8" r="0.75" fill="#1e293b" />
+          <path d="M 25.5 3 L 24 -3 M 24.7 -0.5 L 22 -2 M 27 3 L 27.5 -3.5 M 27.3 -0.5 L 29.8 -2" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 20.2 10.5 L 24.2 12.2" stroke="#dc2626" stroke-width="2" stroke-linecap="round" />
+          <circle cx="23" cy="12.5" r="1.3" fill="#fbbf24" />
+        </g>
+
+        <!-- Reindeer 2 (Rudolph) -->
+        <g transform="translate(98, 1)">
+          <g transform="translate(5, 15)"><g class="leg-a"><path d="M 0 0 L -4 8 L -7 9" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(8, 15)"><g class="leg-b"><path d="M 0 0 L 3 8 L 1 10" fill="none" stroke="#92400e" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(19, 14)"><g class="leg-a"><path d="M 0 0 L 5 7 L 3 10" fill="none" stroke="#78350f" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <g transform="translate(21, 14)"><g class="leg-b"><path d="M 0 0 L 7 5 L 6 8" fill="none" stroke="#92400e" stroke-width="1.8" stroke-linecap="round" /></g></g>
+          <path d="M 2 11 Q -2 8 0 6 Q 3 8 4 11 Z" fill="#fef3c7" />
+          <ellipse cx="13" cy="13" rx="10.5" ry="4.6" fill="#92400e" />
+          <ellipse cx="13" cy="14.5" rx="7.5" ry="2.2" fill="#b45309" opacity="0.65" />
+          <path d="M 19 12 L 24 4 L 29 5 L 23 14 Z" fill="#92400e" />
+          <ellipse cx="27.5" cy="5.5" rx="4.8" ry="2.8" transform="rotate(8 27.5 5.5)" fill="#92400e" />
+          <ellipse cx="23.5" cy="3.5" rx="2.2" ry="1.1" transform="rotate(-30 23.5 3.5)" fill="#78350f" />
+          <circle cx="28.2" cy="4.8" r="0.75" fill="#1e293b" />
+          <path d="M 25.5 3 L 24 -3 M 24.7 -0.5 L 22 -2 M 27 3 L 27.5 -3.5 M 27.3 -0.5 L 29.8 -2" fill="none" stroke="#92400e" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M 20.2 10.5 L 24.2 12.2" stroke="#dc2626" stroke-width="2" stroke-linecap="round" />
+          <circle cx="23" cy="12.5" r="1.3" fill="#fbbf24" />
+          <circle cx="32.5" cy="5.8" r="3.8" fill="#ef4444" opacity="0.35" />
+          <circle cx="32.5" cy="5.8" r="1.7" fill="#ef4444" class="bulb-a" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Snowy Hills & Distant Pines -->
+    <path d="M0 156 Q190 134 410 154 T800 146 L800 185 L0 185 Z" fill="#cbd5e1" opacity="0.75" />
+    <g opacity="0.45" fill="#94a3b8">
+      <path d="M 24 140 L 16 158 L 32 158 Z M 24 147 L 14 164 L 34 164 Z" />
+      <path d="M 134 142 L 127 157 L 141 157 Z M 134 148 L 125 162 L 143 162 Z" />
+      <path d="M 668 143 L 661 158 L 675 158 Z M 668 149 L 659 163 L 677 163 Z" />
+      <path d="M 776 138 L 768 156 L 784 156 Z M 776 145 L 766 162 L 786 162 Z" />
+    </g>
+    <path d="M0 165 Q240 148 520 163 T800 156 L800 185 L0 185 Z" fill="#f8fafc" opacity="0.92" />
+
+    <!-- Left Christmas Tree Cluster -->
+    <g transform="translate(64, 102)">
+      <rect x="-4.5" y="54" width="9" height="12" rx="1.5" fill="#6b4423" />
+      <path d="M 0 28 C -10 38 -22 48 -26 55 Q -13 59 0 56 Q 13 59 26 55 C 22 48 10 38 0 28 Z" fill="#14532d" />
+      <path d="M -25 54 Q -17 57 -10 54 Q -4 57 0 55 Q 6 57 12 54 Q 19 57 25 54" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M 0 16 C -8 25 -18 35 -21 41 Q -10 45 0 42 Q 10 45 21 41 C 18 35 8 25 0 16 Z" fill="#166534" />
+      <path d="M -20 40 Q -12 43 -6 40 Q 0 43 6 40 Q 13 43 20 40" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 0 5 C -7 13 -14 21 -16 27 Q -8 30 0 28 Q 8 30 16 27 C 14 21 7 13 0 5 Z" fill="#15803d" />
+      <path d="M -15 26 Q -7 29 0 27 Q 7 29 15 26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      <path d="M 0 -4 C -5 3 -9 10 -11 14 Q -5 16 0 15 Q 5 16 11 14 C 9 10 5 3 0 -4 Z" fill="#16a34a" />
+      <path d="M -10 13.5 Q -4 15.5 0 14 Q 4 15.5 10 13.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+
+      <path d="M -9 19 Q 2 24 12 21 M -15 32 Q 0 38 16 33 M -20 46 Q -2 53 21 47" fill="none" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="2 2.5" opacity="0.9" />
+
+      <circle cx="-6" cy="21" r="2.2" fill="#ef4444" class="bulb-a" />
+      <circle cx="7" cy="23" r="2.0" fill="#facc15" class="bulb-b" />
+      <circle cx="-11" cy="35" r="2.3" fill="#38bdf8" class="bulb-c" />
+      <circle cx="4" cy="36" r="2.2" fill="#ef4444" class="bulb-b" />
+      <circle cx="13" cy="48" r="2.4" fill="#facc15" class="bulb-a" />
+      <circle cx="-14" cy="49" r="2.2" fill="#ef4444" class="bulb-c" />
+      <circle cx="-1" cy="50" r="2.1" fill="#4ade80" class="bulb-a" />
+
+      <circle cx="0" cy="-6" r="9" fill="url(#star-glow)" />
+      <polygon points="0,-13 2.1,-8.2 7.2,-8.2 3.1,-5.1 4.6,-0.2 0,-3.2 -4.6,-0.2 -3.1,-5.1 -7.2,-8.2 -2.1,-8.2" fill="#f59e0b" class="bulb-a" />
+
+      <g transform="translate(-19, 57)">
+        <rect x="0" y="0" width="9" height="8" rx="1" fill="#dc2626" />
+        <rect x="3.7" y="0" width="1.6" height="8" fill="#fde047" />
+        <rect x="0" y="3.2" width="9" height="1.5" fill="#fde047" />
+      </g>
+      <g transform="translate(11, 59)">
+        <rect x="0" y="0" width="7.5" height="6.5" rx="1" fill="#2563eb" />
+        <rect x="3" y="0" width="1.5" height="6.5" fill="#f8fafc" />
+      </g>
+    </g>
+
+    <g transform="translate(106, 124) scale(0.74)">
+      <rect x="-3.5" y="42" width="7" height="10" rx="1" fill="#5c3a21" />
+      <path d="M 0 18 C -9 27 -18 36 -21 43 Q 0 47 21 43 C 18 36 9 27 0 18 Z" fill="#1e6049" />
+      <path d="M -20 42 Q -8 45 0 43 Q 8 45 20 42" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" />
+      <path d="M 0 7 C -7 15 -14 23 -16 29 Q 0 33 16 29 C 14 23 7 15 0 7 Z" fill="#247559" />
+      <path d="M -15 28 Q 0 31 15 28" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" />
+      <path d="M 0 -3 C -5 4 -10 11 -11 16 Q 0 19 11 16 C 10 11 5 4 0 -3 Z" fill="#2d8a6b" />
+      <path d="M -10 15.5 Q 0 18 10 15.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Right Christmas Tree Cluster -->
+    <g transform="translate(736, 100)">
+      <rect x="-4.5" y="54" width="9" height="12" rx="1.5" fill="#6b4423" />
+      <path d="M 0 28 C -10 38 -22 48 -26 55 Q -13 59 0 56 Q 13 59 26 55 C 22 48 10 38 0 28 Z" fill="#14532d" />
+      <path d="M -25 54 Q -17 57 -10 54 Q -4 57 0 55 Q 6 57 12 54 Q 19 57 25 54" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M 0 16 C -8 25 -18 35 -21 41 Q -10 45 0 42 Q 10 45 21 41 C 18 35 8 25 0 16 Z" fill="#166534" />
+      <path d="M -20 40 Q -12 43 -6 40 Q 0 43 6 40 Q 13 43 20 40" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 0 5 C -7 13 -14 21 -16 27 Q -8 30 0 28 Q 8 30 16 27 C 14 21 7 13 0 5 Z" fill="#15803d" />
+      <path d="M -15 26 Q -7 29 0 27 Q 7 29 15 26" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      <path d="M 0 -4 C -5 3 -9 10 -11 14 Q -5 16 0 15 Q 5 16 11 14 C 9 10 5 3 0 -4 Z" fill="#16a34a" />
+      <path d="M -10 13.5 Q -4 15.5 0 14 Q 4 15.5 10 13.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+
+      <path d="M -11 21 Q 0 25 10 19 M -16 33 Q 0 38 15 32 M -21 47 Q 2 53 20 46" fill="none" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="2 2.5" opacity="0.9" />
+
+      <circle cx="6" cy="21" r="2.2" fill="#ef4444" class="bulb-b" />
+      <circle cx="-7" cy="23" r="2.0" fill="#38bdf8" class="bulb-a" />
+      <circle cx="11" cy="35" r="2.3" fill="#facc15" class="bulb-c" />
+      <circle cx="-4" cy="36" r="2.2" fill="#ef4444" class="bulb-a" />
+      <circle cx="-13" cy="48" r="2.4" fill="#facc15" class="bulb-b" />
+      <circle cx="14" cy="49" r="2.2" fill="#ef4444" class="bulb-c" />
+
+      <circle cx="0" cy="-6" r="9" fill="url(#star-glow)" />
+      <polygon points="0,-13 2.1,-8.2 7.2,-8.2 3.1,-5.1 4.6,-0.2 0,-3.2 -4.6,-0.2 -3.1,-5.1 -7.2,-8.2 -2.1,-8.2" fill="#f59e0b" class="bulb-b" />
+    </g>
+
+    <g transform="translate(694, 123) scale(0.74)">
+      <rect x="-3.5" y="42" width="7" height="10" rx="1" fill="#5c3a21" />
+      <path d="M 0 18 C -9 27 -18 36 -21 43 Q 0 47 21 43 C 18 36 9 27 0 18 Z" fill="#1e6049" />
+      <path d="M -20 42 Q -8 45 0 43 Q 8 45 20 42" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" />
+      <path d="M 0 7 C -7 15 -14 23 -16 29 Q 0 33 16 29 C 14 23 7 15 0 7 Z" fill="#247559" />
+      <path d="M -15 28 Q 0 31 15 28" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" />
+      <path d="M 0 -3 C -5 4 -10 11 -11 16 Q 0 19 11 16 C 10 11 5 4 0 -3 Z" fill="#2d8a6b" />
+      <path d="M -10 15.5 Q 0 18 10 15.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Mini Snowman -->
+    <g transform="translate(714, 160)">
+      <circle cx="0" cy="3" r="5.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" />
+      <circle cx="0" cy="-4.5" r="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8" />
+      <path d="M -3.5 -1.5 Q 0 0 3.5 -1.5" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" />
+      <line x1="2" y1="-1" x2="3.2" y2="3" stroke="#dc2626" stroke-width="1.6" stroke-linecap="round" />
+      <circle cx="-1.3" cy="-5.2" r="0.6" fill="#0f172a" />
+      <circle cx="1.3" cy="-5.2" r="0.6" fill="#0f172a" />
+      <polygon points="0,-4.5 3.5,-3.8 0,-3.3" fill="#f97316" />
+    </g>
+
+    <!-- Snowflakes (soft ice-blue for light mode contrast) -->
+    <g fill="#60a5fa">
+      <circle cx="45" cy="0" r="2.5" class="sf-1" style="animation-delay:-0.5s" />
+      <circle cx="110" cy="0" r="1.8" class="sf-2" style="animation-delay:-2.1s" />
+      <circle cx="165" cy="0" r="2.9" class="sf-3" style="animation-delay:-4.3s" />
+      <circle cx="220" cy="0" r="2.1" class="sf-1" style="animation-delay:-3.2s" />
+      <circle cx="280" cy="0" r="1.5" class="sf-2" style="animation-delay:-5.8s" />
+      <circle cx="335" cy="0" r="2.7" class="sf-1" style="animation-delay:-1.4s" />
+      <circle cx="395" cy="0" r="2.0" class="sf-3" style="animation-delay:-6.7s" />
+      <circle cx="455" cy="0" r="2.4" class="sf-2" style="animation-delay:-0.9s" />
+      <circle cx="515" cy="0" r="1.7" class="sf-1" style="animation-delay:-4.9s" />
+      <circle cx="575" cy="0" r="3.0" class="sf-3" style="animation-delay:-2.5s" />
+      <circle cx="635" cy="0" r="2.2" class="sf-2" style="animation-delay:-3.8s" />
+      <circle cx="695" cy="0" r="1.6" class="sf-1" style="animation-delay:-5.1s" />
+      <circle cx="755" cy="0" r="2.6" class="sf-3" style="animation-delay:-1.2s" />
+      <circle cx="80" cy="0" r="1.5" class="sf-3" style="animation-delay:-7.4s" />
+      <circle cx="250" cy="0" r="2.3" class="sf-2" style="animation-delay:-1.9s" />
+      <circle cx="425" cy="0" r="1.6" class="sf-1" style="animation-delay:-2.8s" />
+      <circle cx="605" cy="0" r="2.3" class="sf-1" style="animation-delay:-6.1s" />
+      <circle cx="725" cy="0" r="1.9" class="sf-2" style="animation-delay:-4.4s" />
+    </g>
+
+    <!-- Greeting Text -->
+    <text x="400" y="96" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji'">Xin chào, mình là Vũ Bảo Châu 👋 🎄</text>
+    <text x="400" y="125" text-anchor="middle" font-size="15" font-weight="500" fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji'">Flutter Developer · Hồ Chí Minh City 🇻🇳 · Merry Christmas ❄️</text>
+  </g>
+</svg>
